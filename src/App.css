@@ -1,0 +1,63 @@
+/* one accent color used across the app */
+:root {
+  --accent: #e63946;
+}
+
+body {
+  background-color: #f4f6f9;
+}
+
+.main-content {
+  padding-top: 2rem;
+}
+
+.section-title {
+  margin-bottom: 1.25rem;
+}
+
+/* welcome message on first load */
+.welcome {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 3rem 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.welcome strong {
+  color: var(--accent);
+}
+
+/* movie cards */
+.movie-card {
+  cursor: pointer;
+  border: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* give every poster the same height in the grid */
+.movie-card .card-img-top {
+  height: 360px;
+  object-fit: cover;
+}
+
+/* the heart button on each card */
+.favorite-button {
+  color: #adb5bd;
+  font-size: 1.2rem;
+  text-decoration: none;
+}
+
+.favorite-button:hover {
+  color: var(--accent);
+}
+
+/* poster inside the modal */
+.modal-poster {
+  max-height: 420px;
+  object-fit: contain;
+}
